@@ -1,0 +1,21 @@
+{
+  "_note": "UNVERIFIED until the first logged-in supervised run (account doesn't exist yet). Candidate CSS/text selectors, tried in order. Fix here, not in code.",
+  "create_button": ["button:has-text('Create')", "a:has-text('Create')", "[data-testid='create-button']"],
+  "upload_video_item": ["text=Upload video", "text=Upload Video", "[role=menuitem]:has-text('Upload')"],
+  "file_input": "input[type=file]",
+  "title_input": ["input[name='title']", "input[placeholder*='itle' i]", "[aria-label*='title' i]"],
+  "description_input": ["textarea[name='description']", "textarea[placeholder*='escription' i]", "[aria-label*='description' i]"],
+  "category_select": ["[aria-label*='ategory' i]", "text=Category"],
+  "category_text": "Gaming",
+  "tags_input": ["input[placeholder*='tag' i]", "[aria-label*='tag' i]"],
+  "upload_done": "text=/upload(ed)? complete|processing complete|ready/i",
+  "next_button": ["button:has-text('Next')", "button:has-text('Continue')"],
+  "visibility_scheduled": ["label:has-text('Scheduled')", "text=Scheduled", "[value='scheduled']"],
+  "schedule_date_input": ["input[type=date]", "input[name*='date' i]", "input[placeholder*='date' i]"],
+  "schedule_time_input": ["input[type=time]", "input[name*='time' i]", "input[placeholder*='time' i]"],
+  "ai_label_regex": "AI|altered|synthetic|generated",
+  "terms_checkboxes": "input[type=checkbox][name*='terms' i], input[type=checkbox][id*='terms' i]",
+  "finish_button": ["button:has-text('Finish')", "button:has-text('Publish')", "button:has-text('Schedule')"],
+  "done_marker": "text=/uploaded|scheduled|published|success/i",
+  "video_link": "a[href*='rumble.com/v']"
+}
