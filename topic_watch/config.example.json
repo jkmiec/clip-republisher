@@ -1,0 +1,10 @@
+{
+  "terms": ["example topic", "example topic update"],
+  "watch_channel_url": "https://www.youtube.com/@ExampleChannel/videos",
+  "watch_channel_label": "watch_channel",
+  "subreddit": "example",
+  "x_query_term": "example topic",
+  "min_titles": 3,
+  "min_channels": 2,
+  "max_prev_titles": 1
+}

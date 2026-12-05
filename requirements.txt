@@ -1,0 +1,3 @@
+requests>=2.31
+# Rumble Studio flow only:
+playwright>=1.40
